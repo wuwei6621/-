@@ -1,5 +1,5 @@
 ---
-name: xhs-title-methodology
+name: wuwei-xhstitle
 description: Xiaohongshu爆款标题方法论。Use when Codex needs to diagnose, rewrite, generate, merge, teach, or build workflows for 小红书/RED titles, 爆款标题, 标题优化, 标题公式, 标题诊断, 封面标题配合, 选题标题化, or content hooks for Chinese social content.
 ---
 
