@@ -1,0 +1,4 @@
+interface:
+  display_name: "小红书爆款标题方法论"
+  short_description: "用于小红书爆款标题生成诊断改写课程整理和选题标题化"
+  default_prompt: "Use $xhs-title-methodology to diagnose and rewrite my Xiaohongshu titles."
